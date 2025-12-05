@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { cn } from "@/lib/utils";
+import { cn } from "@/layers/700_shared/lib/classnames";
 
 const Card = React.forwardRef<
   HTMLDivElement,

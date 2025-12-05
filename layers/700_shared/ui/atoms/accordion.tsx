@@ -4,7 +4,7 @@ import * as React from "react";
 import * as AccordionPrimitive from "@radix-ui/react-accordion";
 import { ChevronDown, Plus } from "lucide-react";
 
-import { cn } from "@/lib/utils";
+import { cn } from "@/layers/700_shared/lib/classnames";
 
 const Accordion = AccordionPrimitive.Root;
 
@@ -53,7 +53,10 @@ const AccordionContent = React.forwardRef<
     {...props}
   >
     <div
-      className={cn("pb-4 pt-0 text-muted-foreground text-[16px]", className)}
+      className={cn(
+        "pb-4 pt-0 text-muted-foreground text-[16px]",
+        className
+      )}
     >
       {children}
     </div>
